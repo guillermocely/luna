@@ -1,0 +1,29 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #1a103d 0%, #3b1d6e 50%, #6d28d9 100%);
+  color: #f8fafc;
+}
+
+.card {
+  padding: 2.5rem 4rem;
+  border-radius: 1.25rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  font-size: 3rem;
+  letter-spacing: 0.05em;
+  color: #fde68a;
+}
